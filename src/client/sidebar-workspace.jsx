@@ -1519,7 +1519,7 @@ export function SidebarWorkspacePane({
 
       {flash && <div className="dsv-sideFlash" role="status">{flash}</div>}
 
-      <div className="dsv-sideScroll">
+      <div className="dsv-sideScroll" onWheelCapture={(event) => event.stopPropagation()}>
         {searchActive ? (
           <section className="dsv-sideGroup" aria-label={t('side.searchResults')}>
             <div className="dsv-sideGroupHead dsv-sideSectionHead">
